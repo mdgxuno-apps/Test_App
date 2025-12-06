@@ -1,0 +1,5 @@
+{
+  "name": "IronPulse Coach",
+  "description": "A mobile-first gym coaching application featuring structured programs, workout tracking, rest timers, and AI-powered exercise advice.",
+  "requestFramePermissions": []
+}
